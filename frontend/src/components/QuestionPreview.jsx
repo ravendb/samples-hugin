@@ -22,7 +22,7 @@ function QuestionPreview({ question, users }) {
             <span>votes</span>
           </div>
           <div className="question-preview-stats-item">
-            <span>{question.Answers.length}</span>
+            <span>{question.AnswerCount ?? 0}</span>
             <span>answers</span>
           </div>
           <div className="question-preview-stats-item">
