@@ -4,12 +4,12 @@
     "net8.0": {
       "RavenDB.Client": {
         "type": "Direct",
-        "requested": "[7.2.6, )",
-        "resolved": "7.2.6",
-        "contentHash": "ZueHqGL8pOHUZfkODU+NUce7QiWpH/YkK4nctT6QCiXMOSDlQ2qq0vUu8biv7/qh1dJy5UCLlsNdEvQqD7VCgg==",
+        "requested": "[7.2.10, )",
+        "resolved": "7.2.10",
+        "contentHash": "A0wEl0DcPEUD7m3WFj8EKVKwkMwfzXWkeknrVuPXvdbSo+GRaG3Uju6KffK2JSQec9Yw4klgQjBPzlhhpML/EQ==",
         "dependencies": {
           "Lambda2Js.Signed": "3.1.4",
-          "Microsoft.AspNetCore.JsonPatch": "10.0.11",
+          "Microsoft.AspNetCore.JsonPatch": "10.0.15",
           "Microsoft.IO.RecyclableMemoryStream": "3.0.1",
           "Newtonsoft.Json": "13.0.4",
           "Nito.AsyncEx.Coordination": "5.1.2"
@@ -28,8 +28,8 @@
       },
       "Microsoft.AspNetCore.JsonPatch": {
         "type": "Transitive",
-        "resolved": "10.0.11",
-        "contentHash": "IE0B7q5/bUAHoOvffJnOfaf5zIxeEpr5Jel4ZLzLyi8L4v1ihYwG88lLn7y2U3P9QXvY3lOG5TFLnF3zXZ+ykg==",
+        "resolved": "10.0.15",
+        "contentHash": "CHhX+ueGfJ2ztunxXD6kfRqKFND6Zt4hbVTSgBFtohziBqB7mhgzp2su0JypQfBLnhiqfZ4tDbZhvHpp0tU7Xw==",
         "dependencies": {
           "Microsoft.CSharp": "4.7.0",
           "Newtonsoft.Json": "13.0.3"
