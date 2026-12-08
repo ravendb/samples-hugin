@@ -5,8 +5,8 @@
     <ImplicitUsings>enable</ImplicitUsings>
   </PropertyGroup>
   <ItemGroup>
-    <PackageReference Include="RavenDB.Client" Version="7.2.6" />
-    <PackageReference Include="SharpCompress" Version="0.49.1" />
+    <PackageReference Include="RavenDB.Client" Version="7.2.10" />
+    <PackageReference Include="SharpCompress" Version="0.50.12" />
     <Compile Include="../ImportStackExchangeDump.cs" Link="Program.cs" />
   </ItemGroup>
 </Project>
